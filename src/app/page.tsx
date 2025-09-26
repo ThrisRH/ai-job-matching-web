@@ -1,11 +1,14 @@
-import LogoutButton from "../components/feature/auth/logout";
+import React from "react";
 import SignIn from "../components/feature/auth/sign-in";
+import LogoutButton from "../components/feature/auth/sign-out";
 
-export default function Home() {
+const page = () => {
   return (
     <div
       style={{
         display: "flex",
+        flexDirection: "column",
+        gap: 24,
         alignItems: "center",
         justifyContent: "center",
         width: "100%",
@@ -13,8 +16,9 @@ export default function Home() {
       }}
     >
       <SignIn />
-      <p>d</p>
       <LogoutButton />
     </div>
   );
-}
+};
+
+export default page;
